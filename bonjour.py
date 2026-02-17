@@ -1,6 +1,7 @@
 # Mon premier script Python
 nom = input("Comment tu t'appelles ? ")
-print(f"Salut {nom} ! Bienvenue dans le monde de Python.")
+pays = input("De quel pays viens-tu ? ")
+print(f"Salut {nom} de {pays} ! Bienvenue dans le monde de Python.")
 
 # Un peu de calcul
 annee_naissance = int(input("Quelle est ton année de naissance ? "))
