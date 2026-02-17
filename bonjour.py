@@ -15,3 +15,4 @@ for i, langage in enumerate(langages, 1):
 
 favori = input("Lequel veux-tu apprendre en premier ? ")
 print(f"Excellent choix ! {favori} est un super langage pour commencer.")
+'xxx'
